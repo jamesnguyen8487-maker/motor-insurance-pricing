@@ -1,0 +1,11 @@
+{
+  "total_rows": 67856,
+  "duplicate_policy_ids": 0,
+  "exposure_outside_0_1": 0,
+  "claim_flag_inconsistent": 0,
+  "cost_without_claim": 0,
+  "claim_without_cost": 0,
+  "negative_values": 0,
+  "invalid_categories": 0,
+  "zero_vehicle_value": 53
+}

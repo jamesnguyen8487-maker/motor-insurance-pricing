@@ -1,0 +1,15 @@
+{
+  "train_policies": 47559,
+  "test_policies": 20297,
+  "test_actual_claims": 1462,
+  "test_predicted_claims": 1483.8,
+  "test_poisson_deviance_model": 7503.9,
+  "test_poisson_deviance_null": 7536.4,
+  "deviance_reduction_pct": 0.43,
+  "test_gini": 0.089,
+  "top_vs_bottom_decile_actual_freq_ratio": 1.84,
+  "test_actual_cost": 2709286.0,
+  "test_predicted_cost": 2830405.0,
+  "freq_aic": 24527.2,
+  "sev_aic": 56865.7
+}

@@ -1,0 +1,7 @@
+veh_body,policy_years,claims,frequency,freq_rank,pct_of_all_claims
+HDTOP,783.3,136,0.1736,1,2.9
+STNWG,7638.4,1248,0.1634,2,26.5
+TRUCK,844.0,130,0.154,3,2.8
+SEDAN,10444.6,1598,0.153,4,33.9
+HBACK,8810.3,1330,0.151,5,28.2
+UTE,2105.7,276,0.1311,6,5.8
